@@ -1,0 +1,21 @@
+{
+	"id": "2f7d43b6-b46c-4979-8f96-5e45b05f1960",
+	"values": [
+		{
+			"key": "url",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "Usertitle",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		}
+	],
+	"name": "pvsshree's Workspace Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2026-05-31T18:00:22.217Z",
+	"_postman_exported_using": "Postman/12.12.6"
+}
