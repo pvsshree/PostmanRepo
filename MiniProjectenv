@@ -1,0 +1,22 @@
+{
+	"id": "e7767d2d-c8c5-4534-a2b5-64580c3ed37d",
+	"name": "MiniProjectenv",
+	"values": [
+		{
+			"key": "base_url",
+			"value": "",
+			"type": "secret",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-06-01T18:30:03.864Z",
+	"_postman_exported_using": "Postman/12.12.6"
+}
